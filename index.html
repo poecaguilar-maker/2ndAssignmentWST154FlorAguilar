@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Awareness Today</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+  <div class="logo">Health Awareness Today</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+
+    <div class="dropdown">
+      <button onclick="toggleDropdown()" class="dropbtn">More ▼</button>
+      <div id="myDropdown" class="dropdown-content">
+        <a href="nutrition.html">Nutrition</a>
+        <a href="exercise.html">Exercise</a>
+        <a href="mental-health.html">Mental Health</a>
+        <a href="poor-sleep.html">Poor Sleep</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>The Growing Problem of Health Nowadays</h1>
+  <p>Awareness is the first step to healthier living.</p>
+</section>
+
+<section class="carousel">
+  <div class="slide active">
+    UNHEALTHY EATING has become a growing problem in modern society, affecting people of all ages. It often includes consuming too much fast food, sugary snacks, processed meals, and drinks high in calories but low in nutrients.
+  </div>
+
+  <div class="slide">
+    LACK OF EXERCISE is a common issue that can negatively affect both physical and mental health. Many people spend long hours sitting at work, using gadgets, or watching television, leaving little time for physical activity.
+  </div>
+
+  <div class="slide">
+    STRESS & MENTAL HEALTH are increasingly recognized as critical components of overall well-being. High levels of stress can lead to anxiety and depression.
+  </div>
+
+  <div class="slide">
+    POOR SLEEP is a serious health issue that affects many people today. Lack of quality sleep can lead to fatigue, poor concentration, weakened immunity, and reduced productivity.
+  </div>
+</section>
+
+<div class="buttons">
+  <button onclick="prevSlide()">Previous</button>
+  <button onclick="nextSlide()">Next</button>
+</div>
+
+<footer>
+  <p>© 2026 Health Awareness Today</p>
+  <p>Promoting better nutrition, exercise, sleep, and mental wellness.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
